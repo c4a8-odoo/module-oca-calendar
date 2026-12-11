@@ -5,7 +5,7 @@
     "name": "Calendar Public Holidays on Working Schedules",
     "summary": "Generate global time off from public holidays so that the "
     "standard working schedule computations take them into account",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1001",
     "license": "AGPL-3",
     "category": "HR/Calendar",
     "author": "glueckkanja AG, Odoo Community Association (OCA)",
